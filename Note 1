@@ -1,0 +1,146 @@
+electrical machine-I
+	List the factors that determine the force on a DC motor. 
+The basic working principle of a DC motor is “Whenever a current-carrying conductor is placed in a magnetic field it experiences a mechanical force. The direction of that force is given by Fleming’s left-hand rule and its magnitude is given by
+
+F = BIL
+Where, F = Force, Newton (N)
+             B = Magnetic flux density, Wb/m2 or Tesla (T)
+             I = Current, Ampere (A)
+             L = Length of the conductor in magnetic field, (m) 
+
+	Why is voltage induced in a coil of a motor?
+What is the direction of induced voltage?
+*A voltage produced in a circuit from a nearby electric field.
+A magnet and a coil of wire can be used to produce an electric current. A voltage is produced when a magnet moves into a coil of wire. This process is called electromagnetic induction. The direction of the induced voltage is reversed when the magnet is moved out of the coil again. It can also be reversed if the other pole of the magnet is moved into the coil. If the coil is a part of a complete circuit then a current will be induced in a circuit. Notice that, no voltage is induced when the magnet is still, even if it is inside the coil.
+To increase the induced voltage-
+-move the magnet faster
+-add more turns to the coil
+-increase the strength of the magnet
+According to Faraday’s Law “ Voltage is induced in a circuit whenever relative motion exist between a conductor and a magnetic field, and the magnitude of a voltage is proportional to the rate of change of flux.”
+ε = -N dФ/dt
+The induced voltage is also called the induced emf.
+The direction of an induced emf is from Lenz’s Law: "The direction of an induced emf/ voltage is such that it will always oppose the change that is causing it.”
+
+	What are the methods used for speed control of DC motors? Describe any one of them.
+DC motor: A DC motor is an electrical machine that converts electrical energy into mechanical energy.
+With a constant voltage applied to the motor, the speed of a motor depends upon the flux. This relationship may be seen from the equation-
+
+E=kϕs
+S=E/kϕ  = (v_t-I_a R_a)/kϕ
+Where,
+S = Speed of the DC motor
+Vt = Motor terminal voltage
+Ra = armature resistance 
+Ia = Current through the armature
+K = constant
+Ф = flux
+
+There are 3 main ways to speed control of DC motors:
+	Changing field current (flux control method)
+	Changing armature resistance (armature control method)
+	Voltage supply ( voltage control method)
+Flux Control Method: 
+The flux control method is based on the principle that by varying the field flux Ф, the speed of DC shunt motor can be changed. 
+
+
+
+
+
+
+In this method, a variable resistance is connected in series with the shunt field winding. By increasing the resistance of the field rheostat, the shunt field current Ish  can be reduced and hence the filed flux. Thus by the flux control method, the speed of a dc shunt can be only increase above the normal speed. The flux control method is frequently used for a speed control of dc shunt motors.
+Armature Control Method:
+Armature control is the most common control technique for dc motors. It is regulating a dc motor’s speed and power by adjusting the current through the armature.
+
+
+
+
+
+   In this method, a variable resistance RC is inserted in series with the armature. The speed of dc shunt  motor is given by,      N∝E_b   also, E_b=v-I_b (R_a+R_c )
+Thus, due to the voltage drop in the controller resistance the back emf is decreased and hence to speed of the motor. The maximum speed that can be obtained using armature resistance control is speed corresponding Rc=0, i.e, normal speed can be obtained.
+Voltage Control Method:
+Multiple voltage control: In this method, the shunt field is connected to a fixed exciting voltage and armature is supplied with different voltage. Voltage across armature is changed with the help of suitable switch gear. The speed is approximate proportional to  the voltage.
+
+
+	How does a four-point starter overcome the objections of a three-point starter?
+Four-point starter:  A four-point starter known as the four-terminal starter is an electrical device used for starting and controlling the speed of a DC motor.
+Three-point starter:  A three-point starter is an electrical device used to start and control the speed of a dc motor.
+
+A four-point starter has overcome the objection of a three-point sarter as below:
+	Reduce inrush current during startup preventing electrical issues.
+	Offers better speed control with an adjustable resistor.
+	Reduces heating and warm.
+	Providing better speed control.
+	Lowering wear and tear on the motor.
+	Minimizing electrical disturbance in the supply network.
+
+	Why starter required for a motor? 
+Starters are devices that control the use of electrical power to equipment. In motors, the counter emf aids the armature resistance in limiting the current through the armature. When power is first applied in the motor, the armature is not rotating. So, the counter emf is 0 and factor that affects the armature current is the Ra. Ra is very small & less than 1Ω. Therefore, the Ia would be very large if the power is applied. This large value of current can damage the motor. Hence additional resistance must be connected in series with the armature to limit the current until the motor rotation can build out as the motor rotation builds up the counter emf.
+That is why starter is required for motor.
+
+	What protection does a 3 points starter offer?
+A three point starter is an electrical device used for starting as well as maintaining the dc shunt motor speed. The connection of resistance in the circuit is in series which decreases the initial high current and guards the equipment against any electrical failure. The three point starter offers protection against an open field circuit. The field circuit of a motor must never be opened. If it is, the motor will run away. The motor connected to three point starter can not run away because of an open field circuit. An open field circuit will interrupt the current flow to the electromagnet thereby deenergized the magnet and shunt permitting the arm to return to off position.
+
+	Briefly explain why a single-phase induction motor is not self-starting.
+Constructionally, this motor is, more or less, similar to a polyphase induction motor, except that (i) its stator is provided with a single-phase winding and (ii) a centrifugal switch is used in some types of motors, in order to cut out a winding, used only for starting purposes. It has distributed stator winding and a squirrel-cage rotor. When fed from a single-phase supply, its stator winding produces a flux (or field) which is only alternating i.e. one which alternates along one space axis only. It is not a synchronously revolving (or rotating) flux, as in the case of a two- or a three-phase stator winding, fed from a 2-or 3-phase supply. Now, an alternating
+or pulsating flux acting on a stationary squirrel-cage rotor cannot produce rotation (only a revolving flux can). That is why a single-phase motor is not self-starting.
+
+	In the split-phase induction motor, does the main-field current lead or lag the starting-winding current? Show the phasor diagram.
+The split-phase motor is also known as a resistance start motor. It has a single cage rotor, and its stator has two windings known as main winding and starting winding. At the starting of the motor both the windings are connected in parallel.
+The current in the starting winding of a split-phase single-phase motor is leading with respect to the current of the winding. The current in the main winding (Im) lag behind the supply voltage V almost by 90º. 
+
+Phasor diagram: 
+
+	Explain double field revolving theory.
+This theory makes use of the idea that an alternating uni-axial quantity can be represented by two oppositely-rotating vectors of half magnitude. Accordingly, an alternating sinusoidal flux can be represented by two revolving fluxes, each equal to half the value of the alternating flux and each rotating synchronously (Ns = 120f/P) in opposite direction*
+As shown in figure below:
+
+
+
+
+
+
+
+
+
+(a) Let the alternating flux have a maximum value of Φm. Its component fluxes A and B will each be equal to Φm /2 revolving in anticlockwise and clockwise directions respectively. After some time, when A and B would have rotated through angle + θand θ.
+(b) The resultant flux would be
+= 2×ϕ_m/2  cos⁡〖2θ/2〗=Φ_m  cos⁡θ
+After a quarter cycle of rotation, fluxes A and B will be oppositely directed.
+(c) so that the resultant flux would be zero. 
+(d) After half a cycle, fluxes A and B will have a resultant of -2×ϕm/2=-ϕ_m  After three-quarters of a cycle, again the resultant is 0.
+(e) and so on. If we plot the values of resultant flux against θbetween limits θ= 0º to θ= 360º, then a curve similar to the one shown below is obtained. 
+
+
+
+
+
+
+	Mention the advantages and disadvantages of polyphase induction motors.
+Of all the a.c. motors, the polyphase induction motor is the one which is extensively used for various kinds of industrial drives. It has the following main advantages and also some dis-advantages:
+Advantages:
+1. It has very simple and extremely rugged, almost unbreakable construction (especially squirrel cage type).
+2. Its cost is low and it is very reliable.
+3. It has sufficiently high efficiency. In normal running condition, no brushes are needed,
+hence frictional losses are reduced. It has a reasonably good power factor.
+4. It requires minimum of maintenance.
+5. It starts up from rest and needs no extra starting motor and has not to be synchronised. Its
+starting arrangement is simple especially for squirrel-cage type motor.
+Disadvantages:
+1. Its speed cannot be varied without sacrificing some of its efficiency.
+2. Just like a d.c. shunt motor, its speed decreases with increase in load.
+3. Its starting torque is somewhat inferior to that of a d.c. shunt motor.
+
+	Explain the reason why the rotor of an induction motor is set into rotation.
+The setting up of the torque for rotating the rotor is explained below :
+
+
+
+
+
+
+
+Fig  (a) shows the stator field which is assumed to be rotating clockwise. The relative motion of the rotor with respect to the stator is anticlockwise. By applying Right-hand rule, the direction of the induced e.m.f. in the rotor is found to be outwards. Hence, the direction of the flux due to rotor current alone, is as shown in Fig (b). Now, by applying the Left-hand rule, or by the effect of combined field [Fig(c)] it is clear that the rotor conductors experience a force tending to rotate them in clockwise direction. Hence, the rotor is set into rotation in the same direction as that of the stator flux (or field).
+
+	Derive the equation of running torque of an induction motor. What is the condition for maximum running torque of an induction motor?
+
+
